@@ -22,9 +22,16 @@ moves the business.
 
 | Project | What it is |
 | --- | --- |
+| [**Bezel Critter**](https://github.com/saroj-shahi/bezel-critter) | Tiny realistic creatures living inside your MacBook notch. A spider, gecko, moth and friends peek out, track your cursor and answer a click with a haptic boop. |
 | [**VibeCheck**](https://github.com/saroj-shahi/vibecheck) | Your Mac's mood, in one little ring. A native macOS menu bar system monitor. |
 | [**ship-site**](https://github.com/saroj-shahi/ship-site) | A release-readiness skill for marketing sites: parallel audits, real-browser checks, a go/no-go report and gated releases. Works with most AI coding agents. |
-| [**Design engineer roadmap**](https://github.com/saroj-shahi/design-engineer-roadmap) | An interactive field guide from product designer to design engineer. |
+| [**Design engineer roadmap**](https://github.com/saroj-shahi/design-engineer-roadmap) | An interactive field guide from product designer to design engineer. [Try it live](https://design-engineer-roadmap.vercel.app). |
+
+Both Mac apps are free, open source and one command away through my [Homebrew tap](https://github.com/saroj-shahi/homebrew-tap):
+
+```bash
+brew install --cask saroj-shahi/tap/bezel-critter saroj-shahi/tap/vibecheck
+```
 
 ### Recent writing
 

@@ -1,5 +1,5 @@
 <a href="https://sarojshahi.com/">
-  <img src="assets/banner.png" width="100%" alt="Saroj Shahi, design leadership that ships. 15+ years in design, 20+ designers led, 100+ designers mentored, 60+ projects shipped.">
+  <img src="assets/banner.png" width="100%" alt="Saroj Shahi. Designing in code, before it had a name. Design architect, leader, and builder: enterprise systems to open-source tools.">
 </a>
 
 # Hi, I'm Saroj

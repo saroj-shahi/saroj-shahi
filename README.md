@@ -1,5 +1,5 @@
 <a href="https://sarojshahi.com/">
-  <img src="assets/banner.png" width="100%" alt="Saroj Shahi. Designing in code, before it had a name. Design architect, leader, and builder: enterprise systems to open-source tools.">
+  <img src="assets/github-banner.png" width="100%" alt="Saroj Shahi. Designing in code, before it had a name. Design architect, leader, and builder: enterprise systems to open-source tools.">
 </a>
 
 # Hi, I'm Saroj
